@@ -43,7 +43,7 @@ Image-Color-Palette-Extractor/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/honeymichael897/PROJ.git
 ```
 
 ### 2. Navigate to the project folder
